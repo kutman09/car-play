@@ -1,0 +1,39 @@
+{
+  "wallSeconds": 37.059,
+  "runtime": {
+    "speed": 77.89265820848944,
+    "nitro": 100,
+    "drift": 0,
+    "combo": 1,
+    "time": 37.19999999999917,
+    "lap": 2,
+    "position": 1,
+    "countdown": -0.01666666666666101,
+    "checkpoint": 1,
+    "bestLap": 37.19999999999917,
+    "lapStart": 37.19999999999917,
+    "distance": 707.4415170914259,
+    "maxSpeed": 78.99064917852255,
+    "wrongWay": false,
+    "activeBoost": false,
+    "camera": 0,
+    "reset": 0,
+    "player": {
+      "x": 7.608572959899902,
+      "y": 0.5455293655395508,
+      "z": -9.917308807373047,
+      "yaw": -0.5162710647963252
+    },
+    "rivals": [],
+    "progress": 1.0625,
+    "finished": true,
+    "eliminated": false,
+    "eliminatedIds": [],
+    "lastElimination": 0,
+    "fps": 6.630043568855983,
+    "drawCalls": 95,
+    "triangles": 34802
+  },
+  "screen": "RESULTS",
+  "errors": []
+}

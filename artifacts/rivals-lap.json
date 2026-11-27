@@ -1,0 +1,65 @@
+{
+  "wallSeconds": 54.343,
+  "runtime": {
+    "speed": 55.63693716086867,
+    "nitro": 100,
+    "drift": 50.31327078670897,
+    "combo": 1,
+    "time": 54.26666666666487,
+    "lap": 1,
+    "position": 5,
+    "countdown": -0.01666666666666101,
+    "checkpoint": 1,
+    "bestLap": 54.26666666666487,
+    "lapStart": 54.26666666666487,
+    "distance": 774.294996874123,
+    "maxSpeed": 93.68107796282737,
+    "wrongWay": false,
+    "activeBoost": false,
+    "camera": 0,
+    "reset": 2,
+    "player": {
+      "x": 0.8997687101364136,
+      "y": 0.547436535358429,
+      "z": 2.9693658351898193,
+      "yaw": -0.4525699898551603
+    },
+    "rivals": [
+      {
+        "x": 139.63088989257812,
+        "z": -58.675743103027344,
+        "progress": 1.76875,
+        "name": "KAI"
+      },
+      {
+        "x": 8.676514625549316,
+        "z": -6.901571273803711,
+        "progress": 1.984375,
+        "name": "NOVA"
+      },
+      {
+        "x": 80.5970687866211,
+        "z": 158.26882934570312,
+        "progress": 1.290625,
+        "name": "REX"
+      },
+      {
+        "x": 164.80426025390625,
+        "z": -45.558982849121094,
+        "progress": 1.728125,
+        "name": "JUNO"
+      }
+    ],
+    "progress": 1,
+    "finished": true,
+    "eliminated": false,
+    "eliminatedIds": [],
+    "lastElimination": 0,
+    "fps": 5.88639262238899,
+    "drawCalls": 162,
+    "triangles": 37770,
+    "impact": 0
+  },
+  "screen": "RESULTS",
+  "errors": []
+}

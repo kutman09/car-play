@@ -1,0 +1,33 @@
+{
+  "runId": "apex-velocity-2026-11-27-final",
+  "captures": [
+    {
+      "state": "desktop-menu",
+      "file": "screenshots/main-menu.png"
+    },
+    {
+      "state": "desktop-garage",
+      "file": "screenshots/garage.png"
+    },
+    {
+      "state": "desktop-track-selection",
+      "file": "screenshots/track-selection.png"
+    },
+    {
+      "state": "desktop-racing",
+      "file": "screenshots/race.png"
+    },
+    {
+      "state": "desktop-results",
+      "file": "screenshots/rivals-finish.png"
+    },
+    {
+      "state": "mobile-menu",
+      "file": "screenshots/mobile-menu.png"
+    },
+    {
+      "state": "mobile-racing",
+      "file": "screenshots/mobile-race.png"
+    }
+  ]
+}

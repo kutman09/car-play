@@ -1,0 +1,11 @@
+{
+  "errors": [],
+  "portrait": {
+    "width": 390,
+    "height": 844
+  },
+  "landscape": {
+    "width": 844,
+    "height": 390
+  }
+}

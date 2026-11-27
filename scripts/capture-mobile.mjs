@@ -1,0 +1,10 @@
+import {chromium} from '@playwright/test';
+import fs from 'node:fs/promises';
+const b=await chromium.launch({headless:true,args:['--enable-webgl','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+const page=await b.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:1});
+const errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error')errors.push(m.text());});
+await page.addInitScript(()=>localStorage.setItem('apex-velocity-save',JSON.stringify({version:2,profile:{credits:10000,owned:['vortex-s1']},settings:{quality:'low',volume:0}})));
+await page.goto('http://127.0.0.1:4173');await page.waitForTimeout(2500);await page.screenshot({path:'artifacts/screenshots/mobile-menu.png'});
+await page.getByRole('button',{name:'RACE NOW',exact:true}).click();await page.getByRole('button',{name:'CONTINUE',exact:true}).click();await page.getByLabel('Race mode').selectOption('Time Trial');await page.getByLabel('Laps',{exact:true}).selectOption('1');await page.setViewportSize({width:844,height:390});await page.getByRole('button',{name:'START RACE',exact:true}).click();await page.locator('.countdown:not(.go)').waitFor({state:'hidden',timeout:60000});
+const gas=await page.getByRole('button',{name:'GAS',exact:true}).boundingBox();await page.mouse.move(gas.x+gas.width/2,gas.y+gas.height/2);await page.mouse.down();await page.waitForTimeout(2200);await page.mouse.up();await page.screenshot({path:'artifacts/screenshots/mobile-race.png'});
+await fs.writeFile('artifacts/mobile-capture.json',JSON.stringify({errors,portrait:{width:390,height:844},landscape:{width:844,height:390}},null,2));console.log({errors});await b.close();

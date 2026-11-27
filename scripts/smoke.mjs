@@ -1,0 +1,14 @@
+import {chromium} from '@playwright/test';
+import fs from 'node:fs/promises';
+await fs.mkdir('artifacts/screenshots',{recursive:true});
+const browser=await chromium.launch({headless:true,args:['--enable-webgl','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+const page=await browser.newPage({viewport:{width:1440,height:900}});
+const errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error')errors.push(m.text());});
+await page.goto('http://127.0.0.1:5173');await page.waitForTimeout(5000);await page.screenshot({path:'artifacts/screenshots/main-menu.png'});
+console.log('menu',await page.locator('h1').allTextContents(),'errors',errors);
+await page.getByRole('button',{name:'RACE NOW',exact:true}).click();await page.waitForTimeout(1000);await page.screenshot({path:'artifacts/screenshots/garage.png'});
+await page.getByRole('button',{name:'CONTINUE',exact:true}).click();await page.getByLabel('Laps',{exact:true}).selectOption('1');await page.getByRole('button',{name:'START RACE',exact:true}).click();
+await page.waitForTimeout(8000);console.log('after start',await page.locator('body').innerText());
+await page.keyboard.down('KeyW');await page.waitForTimeout(5000);await page.keyboard.up('KeyW');console.log('speed',await page.locator('.speed-number').textContent());
+await page.screenshot({path:'artifacts/screenshots/race.png'});console.log('errors',errors);
+await browser.close();

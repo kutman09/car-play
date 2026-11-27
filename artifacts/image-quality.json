@@ -1,0 +1,85 @@
+{
+  "note": "Whole screenshot coverage, including HUD; not a canvas-only visual quality score.",
+  "captures": [
+    {
+      "file": "full-lap.png",
+      "width": 960,
+      "height": 600,
+      "screenshotColorEntropyBits": 2.742,
+      "dominantQuantizedColorShare": 0.368,
+      "luminanceStdDev": 47.14,
+      "edgeShare": 0.0973,
+      "nonBlank": true
+    },
+    {
+      "file": "garage.png",
+      "width": 1440,
+      "height": 900,
+      "screenshotColorEntropyBits": 3.964,
+      "dominantQuantizedColorShare": 0.296,
+      "luminanceStdDev": 28.51,
+      "edgeShare": 0.1126,
+      "nonBlank": true
+    },
+    {
+      "file": "main-menu.png",
+      "width": 1440,
+      "height": 900,
+      "screenshotColorEntropyBits": 4.047,
+      "dominantQuantizedColorShare": 0.274,
+      "luminanceStdDev": 41.44,
+      "edgeShare": 0.119,
+      "nonBlank": true
+    },
+    {
+      "file": "mobile-menu.png",
+      "width": 390,
+      "height": 844,
+      "screenshotColorEntropyBits": 3.746,
+      "dominantQuantizedColorShare": 0.274,
+      "luminanceStdDev": 54.54,
+      "edgeShare": 0.1667,
+      "nonBlank": true
+    },
+    {
+      "file": "mobile-race.png",
+      "width": 844,
+      "height": 390,
+      "screenshotColorEntropyBits": 3.753,
+      "dominantQuantizedColorShare": 0.263,
+      "luminanceStdDev": 37.0,
+      "edgeShare": 0.13,
+      "nonBlank": true
+    },
+    {
+      "file": "race.png",
+      "width": 1440,
+      "height": 900,
+      "screenshotColorEntropyBits": 3.862,
+      "dominantQuantizedColorShare": 0.231,
+      "luminanceStdDev": 33.06,
+      "edgeShare": 0.1123,
+      "nonBlank": true
+    },
+    {
+      "file": "rivals-finish.png",
+      "width": 960,
+      "height": 600,
+      "screenshotColorEntropyBits": 3.335,
+      "dominantQuantizedColorShare": 0.28,
+      "luminanceStdDev": 47.78,
+      "edgeShare": 0.0599,
+      "nonBlank": true
+    },
+    {
+      "file": "track-selection.png",
+      "width": 1440,
+      "height": 900,
+      "screenshotColorEntropyBits": 3.351,
+      "dominantQuantizedColorShare": 0.368,
+      "luminanceStdDev": 26.79,
+      "edgeShare": 0.0971,
+      "nonBlank": true
+    }
+  ]
+}

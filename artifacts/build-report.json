@@ -1,0 +1,49 @@
+{
+  "assets": [
+    {
+      "file": "index-DAJWr5c5.css",
+      "bytes": 48718,
+      "gzipBytes": 11163
+    },
+    {
+      "file": "index-DDxF33Qq.js",
+      "bytes": 553370,
+      "gzipBytes": 181011
+    },
+    {
+      "file": "physics-BTS5pRUR.js",
+      "bytes": 2310517,
+      "gzipBytes": 859463
+    },
+    {
+      "file": "RaceScene-FCyI8Sjc.js",
+      "bytes": 141748,
+      "gzipBytes": 51839
+    },
+    {
+      "file": "react-4S0LCYST.js",
+      "bytes": 196630,
+      "gzipBytes": 62496
+    },
+    {
+      "file": "three-Cg_yC2Ga.js",
+      "bytes": 704363,
+      "gzipBytes": 179939
+    }
+  ],
+  "totalJavaScriptGzipBytes": 1334748,
+  "versions": {
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "@react-three/postprocessing": "3.2.2",
+    "@react-three/rapier": "2.2.0",
+    "gsap": "3.15.1",
+    "howler": "2.2.4",
+    "lucide-react": "0.468.0",
+    "postprocessing": "6.39.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.180.0",
+    "zustand": "5.1.0"
+  }
+}

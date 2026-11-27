@@ -1,0 +1,170 @@
+[
+  {
+    "repo": "mrdoob/three.js",
+    "license": "MIT",
+    "branch": "dev",
+    "url": "https://github.com/mrdoob/three.js",
+    "reviewed": "2026-11-27",
+    "use": "Technical reference only; no game source copied."
+  },
+  {
+    "repo": "pmndrs/react-three-fiber",
+    "license": "MIT",
+    "branch": "master",
+    "url": "https://github.com/pmndrs/react-three-fiber",
+    "reviewed": "2026-11-27",
+    "use": "Technical reference only; no game source copied."
+  },
+  {
+    "repo": "pmndrs/drei",
+    "license": "MIT",
+    "branch": "master",
+    "url": "https://github.com/pmndrs/drei",
+    "reviewed": "2026-11-27",
+    "use": "Technical reference only; no game source copied."
+  },
+  {
+    "repo": "pmndrs/react-three-rapier",
+    "license": "MIT",
+    "branch": "main",
+    "url": "https://github.com/pmndrs/react-three-rapier",
+    "reviewed": "2026-11-27",
+    "use": "Technical reference only; no game source copied."
+  },
+  {
+    "repo": "dimforge/rapier.js",
+    "license": "Apache-2.0",
+    "branch": "master",
+    "url": "https://github.com/dimforge/rapier.js",
+    "reviewed": "2026-11-27",
+    "use": "Technical reference only; no game source copied."
+  },
+  {
+    "repo": "pmndrs/react-postprocessing",
+    "license": "MIT",
+    "branch": "master",
+    "url": "https://github.com/pmndrs/react-postprocessing",
+    "reviewed": "2026-11-27",
+    "use": "Technical reference only; no game source copied."
+  },
+  {
+    "repo": "pmndrs/zustand",
+    "license": "MIT",
+    "branch": "main",
+    "url": "https://github.com/pmndrs/zustand",
+    "reviewed": "2026-11-27",
+    "use": "Technical reference only; no game source copied."
+  },
+  {
+    "repo": "seancope357/apex-drive",
+    "license": null,
+    "branch": "main",
+    "url": "https://github.com/seancope357/apex-drive",
+    "reviewed": "2026-11-27",
+    "use": "Technical reference only; no game source copied."
+  },
+  {
+    "repo": "DyanGao/Car-Mini-Game",
+    "license": null,
+    "branch": "main",
+    "url": "https://github.com/DyanGao/Car-Mini-Game",
+    "reviewed": "2026-11-27",
+    "use": "Technical reference only; no game source copied."
+  },
+  {
+    "repo": "Yashparmar1125/Car-Game-ThreeJS",
+    "license": null,
+    "branch": "main",
+    "url": "https://github.com/Yashparmar1125/Car-Game-ThreeJS",
+    "reviewed": "2026-11-27",
+    "use": "Technical reference only; no game source copied."
+  },
+  {
+    "repo": "Fizgrad/WebRacingCar",
+    "license": null,
+    "branch": "main",
+    "url": "https://github.com/Fizgrad/WebRacingCar",
+    "reviewed": "2026-11-27",
+    "use": "Technical reference only; no game source copied."
+  },
+  {
+    "repo": "Mugen87/yuka",
+    "license": "MIT",
+    "branch": "master",
+    "url": "https://github.com/Mugen87/yuka",
+    "reviewed": "2026-11-27",
+    "use": "Technical reference only; no game source copied."
+  },
+  {
+    "repo": "greensock/GSAP",
+    "license": null,
+    "branch": "master",
+    "url": "https://github.com/greensock/GSAP",
+    "reviewed": "2026-11-27",
+    "use": "Technical reference only; no game source copied."
+  },
+  {
+    "repo": "goldfire/howler.js",
+    "license": "MIT",
+    "branch": "master",
+    "url": "https://github.com/goldfire/howler.js",
+    "reviewed": "2026-11-27",
+    "use": "Technical reference only; no game source copied."
+  },
+  {
+    "repo": "microsoft/playwright",
+    "license": "Apache-2.0",
+    "branch": "main",
+    "url": "https://github.com/microsoft/playwright",
+    "reviewed": "2026-11-27",
+    "use": "Technical reference only; no game source copied."
+  },
+  {
+    "repo": "majidmanzarpour/threejs-game-skills",
+    "license": "MIT",
+    "branch": "main",
+    "url": "https://github.com/majidmanzarpour/threejs-game-skills",
+    "reviewed": "2026-11-27",
+    "use": "Technical reference only; no game source copied."
+  },
+  {
+    "repo": "MengTo/Skills",
+    "license": "MIT",
+    "branch": "main",
+    "url": "https://github.com/MengTo/Skills",
+    "reviewed": "2026-11-27",
+    "use": "Technical reference only; no game source copied."
+  },
+  {
+    "repo": "agioracle/web-game-development-skills",
+    "license": "MIT",
+    "branch": "main",
+    "url": "https://github.com/agioracle/web-game-development-skills",
+    "reviewed": "2026-11-27",
+    "use": "Technical reference only; no game source copied."
+  },
+  {
+    "repo": "hexclave/game-dev-skills",
+    "license": null,
+    "branch": "main",
+    "url": "https://github.com/hexclave/game-dev-skills",
+    "reviewed": "2026-11-27",
+    "use": "Technical reference only; no game source copied."
+  },
+  {
+    "repo": "vercel-labs/agent-skills",
+    "license": null,
+    "branch": "main",
+    "url": "https://github.com/vercel-labs/agent-skills",
+    "reviewed": "2026-11-27",
+    "use": "Technical reference only; no game source copied."
+  },
+  {
+    "repo": "vercel-labs/open-agents",
+    "license": "MIT",
+    "branch": "main",
+    "url": "https://github.com/vercel-labs/open-agents",
+    "reviewed": "2026-11-27",
+    "use": "Technical reference only; no game source copied."
+  }
+]

@@ -1,0 +1,15 @@
+import {chromium} from '@playwright/test';
+import fs from 'node:fs/promises';
+const browser=await chromium.launch({headless:true,args:['--enable-webgl','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+const page=await browser.newPage({viewport:{width:1440,height:900},deviceScaleFactor:1});
+const errors=[],failed=[],external=[];
+page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error')errors.push(m.text());});page.on('requestfailed',r=>failed.push({url:r.url(),error:r.failure()?.errorText}));page.on('request',r=>{if(!r.url().startsWith('http://127.0.0.1')&&!r.url().startsWith('data:')&&!r.url().startsWith('blob:'))external.push(r.url());});
+await page.goto(process.argv[2]??'http://127.0.0.1:4173');await page.waitForTimeout(4000);
+await page.screenshot({path:'artifacts/screenshots/main-menu.png'});
+await page.getByRole('button',{name:'RACE NOW',exact:true}).click();await page.waitForTimeout(700);await page.screenshot({path:'artifacts/screenshots/garage.png'});
+await page.getByRole('button',{name:'CONTINUE',exact:true}).click();await page.screenshot({path:'artifacts/screenshots/track-selection.png'});
+await page.getByRole('button',{name:'BACK',exact:true}).click();await page.getByRole('button',{name:'BACK',exact:true}).click();await page.getByRole('button',{name:'Settings',exact:true}).click();await page.getByLabel('QUALITY',{exact:true}).selectOption('low');await page.getByRole('button',{name:'BACK',exact:true}).click();
+await page.getByRole('button',{name:'RACE NOW',exact:true}).click();await page.getByRole('button',{name:'CONTINUE',exact:true}).click();await page.getByLabel('Laps',{exact:true}).selectOption('1');await page.getByLabel('Race mode').selectOption('Time Trial');await page.getByRole('button',{name:'START RACE',exact:true}).click();await page.locator('.countdown:not(.go)').waitFor({state:'hidden',timeout:60000});
+await page.keyboard.down('KeyW');await page.waitForTimeout(2800);await page.keyboard.up('KeyW');await page.screenshot({path:'artifacts/screenshots/race.png'});
+const info=await page.evaluate(()=>{const c=document.querySelector('canvas');const gl=c?.getContext('webgl2');const debug=gl?.getExtension('WEBGL_debug_renderer_info');return {viewport:{width:innerWidth,height:innerHeight},drawingBuffer:c?{width:c.width,height:c.height}:null,gpu:gl&&debug?gl.getParameter(debug.UNMASKED_RENDERER_WEBGL):'unavailable',productionHooksPresent:!!window.__APEX_TEST__};});
+await fs.writeFile('artifacts/browser-capture.json',JSON.stringify({...info,errors,failed,external},null,2));console.log(JSON.stringify({...info,errors,failed,external}));await browser.close();
